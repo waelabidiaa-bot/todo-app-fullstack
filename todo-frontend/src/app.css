@@ -1,0 +1,16 @@
+/* Global variables – Beige/White theme */
+:root {
+  --primary: #8b5e3c;      /* warm brown for accents */
+  --primary-dark: #6b4226;
+  --primary-light: #c4a47c;
+  --secondary: #f8f4e6;    /* light beige */
+  --text: #3e2a1f;         /* dark brown */
+  --text-light: #7a5a4a;
+  --border: #e2d5c0;
+  --card-bg: #fffdf9;      /* off-white beige */
+  --body-bg: #fefaf5;      /* very light beige background */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.08);
+  --radius: 12px;
+}

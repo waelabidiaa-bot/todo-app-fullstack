@@ -1,0 +1,29 @@
+/* Global reset and full-height layout */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: 'Arial', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, sans-serif;
+  background-color: #fefaf5; /* matches --body-bg */
+  color: #3e2a1f;            /* matches --text */
+  line-height: 1.5;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+}
+
+/* The .app class (from App.jsx) takes remaining space */
+.app {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
